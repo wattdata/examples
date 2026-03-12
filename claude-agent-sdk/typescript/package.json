@@ -1,0 +1,20 @@
+{
+  "name": "claude-agent-sdk-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-audience": "tsx generate-audience.ts",
+    "generate-audience-structured": "tsx generate-audience-structured.ts",
+    "resolve-enrich": "tsx resolve-enrich.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.72",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

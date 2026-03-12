@@ -1,0 +1,19 @@
+{
+  "name": "watt-sdk-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx generate-audience.ts",
+    "generate-audience": "tsx generate-audience.ts"
+  },
+  "dependencies": {
+    "@wattdata/sdk": "^0.1.0",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
