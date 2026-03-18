@@ -12,11 +12,12 @@ Choose your framework and follow the setup instructions in each folder:
 | **Claude Agent SDK** | [`/claude-agent-sdk/typescript`](./claude-agent-sdk/typescript/) | TypeScript |
 | **Claude Agent SDK** | [`/claude-agent-sdk/python`](./claude-agent-sdk/python/) | Python |
 | **Vercel AI SDK** | [`/vercel-ai-sdk`](./vercel-ai-sdk/) | TypeScript |
+| **Native MCP Client** | [`/mcp-client/typescript`](./mcp-client/typescript/) | TypeScript |
+| **Native MCP Client** | [`/mcp-client/python`](./mcp-client/python/) | Python |
 | Mastra | — | TypeScript (coming soon) |
 | LangChain.js | — | TypeScript (coming soon) |
 | LangChain | — | Python (coming soon) |
 | PydanticAI | — | Python (coming soon) |
-| Native MCP | — | TypeScript (coming soon) |
 | Cloudflare Agents | — | TypeScript (coming soon) |
 
 ## Examples Included

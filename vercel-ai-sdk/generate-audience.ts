@@ -22,7 +22,7 @@ const client = await createMCPClient({
   transport: {
     type: "http",
     url: process.env.WATT_MCP_URL!,
-    headers: { "x-api-key": process.env.WATT_API_KEY! },
+    headers: { Authorization: `Bearer ${process.env.WATT_API_KEY!}` },
   },
 });
 
