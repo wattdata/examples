@@ -5,10 +5,13 @@
   "type": "module",
   "scripts": {
     "start": "tsx generate-audience.ts",
-    "generate-audience": "tsx generate-audience.ts"
+    "generate-audience": "tsx generate-audience.ts",
+    "structured-output": "tsx structured-output.ts",
+    "custom-tools": "tsx custom-tools.ts"
   },
   "dependencies": {
-    "@wattdata/sdk": "^0.1.0",
+    "@wattdata/sdk": "^0.2.0",
+    "ai": "^6.0.116",
     "dotenv": "^17.3.1"
   },
   "devDependencies": {
