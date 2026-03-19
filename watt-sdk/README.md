@@ -1,4 +1,4 @@
-# Watt SDK Example
+# Watt SDK Examples
 
 Connect to Watt Data using the `@wattdata/sdk` TypeScript client.
 
@@ -10,16 +10,34 @@ npm install
 
 # 2. Set environment variables
 cp .env.example .env
-# Edit .env and add your WATT_API_KEY (and optionally ANTHROPIC_API_KEY for BYOK)
+# Edit .env and add your WATT_API_KEY and ANTHROPIC_API_KEY
 ```
 
-## Run
+## Examples
+
+### Generate Audience
+
+Describe an audience in plain English, get back a downloadable CSV.
 
 ```bash
 npm run generate-audience -- "Gen Z home cooking enthusiasts with $100k+ household income interested in culinary tourism or cooking events"
 ```
 
-Generates a B2C audience matching the description and prints the results.
+### Structured Output
+
+Same audience generation, but returns typed JSON (audience size, trait IDs, download URL) instead of raw text.
+
+```bash
+npm run structured-output -- "Gen Z home cooking enthusiasts with $100k+ household income interested in culinary tourism or cooking events"
+```
+
+### Custom Tools
+
+Generates an audience and uses a custom `draft_slack_message` tool to summarize results as a Slack message draft.
+
+```bash
+npm run custom-tools -- "Gen Z home cooking enthusiasts with $100k+ household income interested in culinary tourism or cooking events"
+```
 
 ## Documentation
 
